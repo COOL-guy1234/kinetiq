@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#08090c">
+<title>KINETIQ · Android &amp; iPhone</title>
+<meta name="description" content="Get the KINETIQ beta for Android or iPhone. Talk to KIQ, log workouts and track your progress.">
+<link rel="icon" href="k.svg"><link rel="preload" href="900Black_Italic.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="page.js"></script>
+<script defer src="scene.js"></script>
+</head>
+<body>
+<div class="hero" id="download">
+  <canvas aria-hidden="true" id="trails"></canvas>
+  <header class="wrap">
+    <a href="#download" class="brand"><img src="k.svg" alt="">KINETIQ</a>
+    <nav aria-label="Download help">
+      <a href="#install">How to install</a>
+      <button data-modal="changes">What’s new</button>
+      <button class="qr" data-modal="scan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M3 3h6v6H3zm12 0h6v6h-6zM3 15h6v6H3zM13 13h4v4h4m-8 0v4m4 0h4m0-8v-1M12 3v3m-9 6h4"/></svg>Scan QR</button>
+    </nav>
+  </header>
+  <main class="wrap">
+    <div class="copy">
+      <div class="eyebrow"><i></i> Mobile beta <span>1.0.12</span></div>
+      <h1>A NEW WAY<br><em>TO MOVE.</em></h1>
+      <p>Plan your training with KIQ, log every set and see your progress come to life.</p>
+      <div class="actions">
+        <a id="apk" class="primary" href="KINETIQ-Beta-1.0.12.apk" download="KINETIQ-Beta-1.0.12.apk"><svg viewBox="0 0 30 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M1 20a14 14 0 0 1 28 0H1Zm8-4a1.45 1.45 0 1 0 0-2.9A1.45 1.45 0 0 0 9 16Zm12 0a1.45 1.45 0 1 0 0-2.9 1.45 1.45 0 0 0 0 2.9Z"/><path d="M9 9 5 2m16 7 4-7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>Download APK</a>
+        <a id="iphone" class="primary" href="https://kinetiq-mobile-5k8v.arcanespoon2048.chatgpt.site/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="1.75" width="14" height="20.5" rx="3.5"/><path d="M10 5h4m-4 14h4" stroke-linecap="round"/></svg>Open for iPhone</a>
+        
+      </div>
+      <div class="meta"><span class="spec">Android 8.0+ · 17.9 MB</span><span></span>15-day free trial</div>
+      
+      <button class="watch" data-modal="film"><b><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.5 4.9a1 1 0 0 1 1.5-.87l12 7.1a1 1 0 0 1 0 1.74L8 20a1 1 0 0 1-1.5-.87z"/></svg></b>Watch film</button>
+      <div id="notice" role="status"></div>
+    </div>
+    <div class="show" aria-label="KINETIQ app preview" role="region">
+      <div id="device">
+        <img id="fallback" src="home.png" alt="KINETIQ Home screen with KIQ and a workout log">
+        <canvas id="phone" aria-hidden="true"></canvas>
+      </div>
+      <div class="switch" aria-label="Choose an app screen" role="group">
+        <button aria-label="Home" aria-pressed="true"></button><button aria-label="Train" aria-pressed="false"></button><button aria-label="KIQ Voice" aria-pressed="false"></button>
+      </div>
+    </div>
+  </main>
+  <div class="wrap bottom">
+    <a href="#install"><span class="mouse"></span> Install guide</a>
+    <button id="motion" aria-label="Pause motion"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M5 4h3v12H5zm7 0h3v12h-3z"/></svg></button>
+  </div>
+</div>
+<section id="install" class="wrap">
+  <div><div class="eyebrow"><i></i> Getting started</div><h2>GET THE <br>APP.</h2></div>
+  <div class="guide">
+    <details id="apple-help"><summary>Install on iPhone</summary><p>Open the <a href="https://kinetiq-mobile-5k8v.arcanespoon2048.chatgpt.site/">KINETIQ web app</a> in Safari. Tap Share, choose Add to Home Screen, enable Open as Web App if shown and tap Add.</p><p>Open KINETIQ from its icon while online before creating a profile. Your journal is saved in that installation. Safari tabs and Android can have separate data.</p></details>
+    <details open id="droid-help"><summary>Download for Android</summary><p>Tap Download APK on your Android phone. If you’re on a computer, use <button data-modal="scan">Scan QR</button> to open this page on your phone.</p></details>
+    <details><summary>Install or update the APK</summary><p>Open <strong>KINETIQ-Beta-1.0.12.apk</strong> from Downloads. Check the filename and source before choosing Install or Update. If Android asks, allow installation from this browser only for this install, then turn the permission off again. Keep Play Protect on.</p></details>
+    <details><summary>Check your version</summary><p>Open KINETIQ and look for <strong>BETA 1.0.12</strong> beside the logo. Updating over an earlier beta keeps your journal in place. Avoid uninstalling the previous version.</p><a href="KINETIQ-Beta-1.0.12.apk.sha256" download>Download SHA-256 checksum</a></details>
+    <details><summary>How does the trial work?</summary><p>Start your 15-day trial after setup. This beta uses a demo subscription. It doesn’t collect payment or renew automatically.</p></details>
+  </div>
+</section>
+<footer class="wrap"><a href="#download" class="brand"><img src="k.svg" alt="">KINETIQ</a><button data-modal="changes">Beta 1.0.12 release notes</button></footer>
+<dialog id="scan" aria-labelledby="scan-h"><button class="close" aria-label="Close">×</button><h3 id="scan-h">Get it on your phone</h3><p>Scan with your phone camera. Open this page in Safari for iPhone or your Android browser.</p><img src="scan.png" alt="QR code for this download page" width="236" height="236"><button class="primary" id="copy">Copy page link</button></dialog>
+<dialog id="film" aria-label="KINETIQ launch film"><button class="close" aria-label="Close">×</button><video controls playsinline preload="none" muted aria-label="Silent KINETIQ launch film, 20 seconds" src="film.mp4"></video></dialog>
+<dialog id="changes" aria-labelledby="changes-h"><button class="close" aria-label="Close">×</button><div class="eyebrow"><i></i> Beta 1.0.12</div><h3 id="changes-h">What’s new</h3><strong>Now on iPhone</strong><p>Add KINETIQ to your Home Screen from Safari. Your workout log stays available offline after setup.</p><strong>Explore KINETIQ in 3D</strong><p>Tap the phone on the membership screen to see Home, Train and KIQ Voice. Swipe to explore each feature or tap Watch tour for the short film.</p><strong>See the preview again</strong><p>Already started your trial? Open KINETIQ membership in your profile settings. Your trial dates stay the same.</p></dialog>
+</body></html>
+
