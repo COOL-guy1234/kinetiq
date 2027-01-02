@@ -1,4 +1,4 @@
-# KINETIQ · Beta 1.0.20
+# KINETIQ · Beta 1.0.23
 
 [Get KINETIQ for Android or iPhone](https://cool-guy1234.github.io/kinetiq/)
 
@@ -8,6 +8,6 @@ This is a testing release. The subscription screen is a demo and does not collec
 
 ## Android download
 
-File `KINETIQ-Beta-1.0.20.apk`
+File `KINETIQ-Beta-1.0.23.apk`
 
-SHA-256 `7671331296d3c79f3a7ec58831b68d8074f1f5e0a74381328ff5cdcd6587d3a8`
+SHA-256 `5666c53a1e894b33b906f098d56de927e4267e808cf073a4757b2c17c6bb92ac`
